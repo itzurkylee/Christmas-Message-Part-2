@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Christmas Message Part 2</title>
+    <style>
+        /* Background and text styling */
+        body {
+            margin: 0;
+            height: 100vh;
+            background-color: #8B0000; /* Dark red */
+            color: #fff;
+            font-family: 'Arial', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .message {
+            z-index: 2;
+            max-width: 600px;
+            padding: 20px;
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 15px;
+            box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+        }
+
+        .message h1 {
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+
+        .message p {
+            font-size: 1.2em;
+        }
+
+        /* Snowflake styling */
+        .snowflake {
+            position: absolute;
+            top: -10px;
+            color: #fff;
+            font-size: 1em;
+            user-select: none;
+            pointer-events: none;
+            animation-name: fall;
+            animation-timing-function: linear;
+            animation-iteration-count: infinite;
+        }
+
+        @keyframes fall {
+            0% { transform: translateY(0) rotate(0deg); }
+            100% { transform: translateY(100vh) rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+    <img src="https://media.tenor.com/jEAYDKKZHJAAAAAi/dudu-bubu.gif" alt="istiker">
+    <div class="message">
+        
+        <h1>🎄 Hey babyy its part 2!! 🎄</h1>
+        <p>
+             Merry Christmas na agad! 😘<br>
+            im so happy kasi kasama kita this holiday season. <br>
+            Gusto ko lang malaman mo na kahit gaano ka/ako ka busy o stress ka sa school, <br>
+            nandito lang ako para sa’yo palagi. ❤️<br>
+            Promise, this Christmas, bawat tawa at smile mo, bawat hug mo, <br>
+            make it extra special kasi deserve mo/natin yan. <br>
+            Excited na ako na mag-share tayo ng mga moments, kahit simpleng Christmas lang <br>
+            o kahit pure chika habang nagcha-chill lang tayo sa tambayan natin jan sainyo ueueu. <br>
+            Ikaw ang reason kung bakit mas masaya ang ang umpisa ng ber months ko, <br>
+            at I swear, mas masaya pa kapag kasama kita next year and beyond. 🌟<br>
+            So relax ka lang, chill, and let’s make memories na hindi malilimutan! <br>
+            Love you to the moon and back and forth babyy ko HAHAHAHAHHA MWAHHH ! 💖
+        </p>
+    </div>
+
+    <script>
+        // Snowflake generation
+        const snowCount = 50; // number of snowflakes
+
+        for(let i=0; i<snowCount; i++){
+            let snow = document.createElement('div');
+            snow.classList.add('snowflake');
+            snow.style.left = Math.random() * window.innerWidth + 'px';
+            snow.style.fontSize = (Math.random() * 10 + 10) + 'px';
+            snow.style.animationDuration = (Math.random() * 5 + 5) + 's';
+            snow.style.opacity = Math.random();
+            snow.innerHTML = '❄'; // snowflake symbol
+            document.body.appendChild(snow);
+        }
+    </script>
+</body>
+</html>
